@@ -1,8 +1,8 @@
 #
 # Copyright (c) 2018-2026 Nick Peng (pymumu@gmail.com)
 # This is free software, licensed under the GNU General Public License v3.
-#smartdns-webui:https://github.com/pymumu/smartdns-webui
-#smartdns:https://github.com/pymumu/smartdns
+#smartdns-webui:  https://github.com/pymumu/smartdns-webui
+#smartdns:   https://github.com/pymumu/smartdns
 #备忘：将smartdns和smartdn-webui的version修改为pymumu原始仓库最新代码的hash.
 #
 
