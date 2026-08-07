@@ -1,7 +1,10 @@
 #
 # Copyright (c) 2018-2026 Nick Peng (pymumu@gmail.com)
 # This is free software, licensed under the GNU General Public License v3.
-#luci界面：luci-app-smartdns smartdns-webui:https://github.com/pymumu/smartdns-webui smartdns:https://github.com/pymumu/smartdns 备忘：直接到pymumu原始仓库复制最新代码的hash修改version.
+#smartdns-webui:https://github.com/pymumu/smartdns-webui
+#smartdns:https://github.com/pymumu/smartdns
+#备忘：将smartdns和smartdn-webui的version修改为pymumu原始仓库最新代码的hash.
+#
 
 include $(TOPDIR)/rules.mk
 
