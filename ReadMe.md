@@ -2,6 +2,9 @@
 
 此仓库为smartdns独立仓库，为单独编译使用，可配合luci-app-smartdns一起使用。  
 luci界面：[luci-app-smartdns](https://github.com/pymumu/luci-app-smartdns)
+smartdns-webui:[https://github.com/pymumu/smartdns-webui](url)
+smartdns:[https://github.com/pymumu/smartdns](url)
+备忘：直接到pymumu原始仓库复制最新代码的hash修改version.
 
 ## 使用方式
 
